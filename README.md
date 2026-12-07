@@ -119,7 +119,8 @@ Have an interesting project, an idea to discuss, or an opportunity to collaborat
 
 <br/>
 
-[![GitHub Profile](https://img.shields.io/badge/CONNECT_ON_GITHUB-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoumitaTalukderMou)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/moumita-talukder-mou-807a1036a)
+[![GitHub](https://img.shields.io/badge/GITHUB-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoumitaTalukderMou)
 
 <br/>
 
