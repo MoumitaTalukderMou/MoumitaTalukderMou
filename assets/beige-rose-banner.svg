@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F0E8"/><stop offset=".55" stop-color="#E8D4CC"/><stop offset="1" stop-color="#C58F91"/></linearGradient>
+ <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#A87878" opacity=".23"/></pattern>
+</defs>
+<rect width="1200" height="360" rx="28" fill="url(#bg)"/><rect width="1200" height="360" rx="28" fill="url(#dots)"/>
+<circle cx="1030" cy="70" r="170" fill="#FFF9F3" opacity=".28"/><circle cx="1090" cy="320" r="210" fill="#9D686C" opacity=".12"/>
+<path d="M0 290 C220 230 320 370 560 285 S930 220 1200 290" fill="none" stroke="#FFF9F3" stroke-width="2" opacity=".7"/>
+<text x="78" y="118" font-family="Georgia,serif" font-size="25" letter-spacing="5" fill="#805C55">HELLO, I'M</text>
+<text x="72" y="205" font-family="Georgia,serif" font-size="76" font-weight="bold" fill="#553F3A">Moumita.</text>
+<text x="80" y="258" font-family="Arial,sans-serif" font-size="23" letter-spacing="2" fill="#76564F">CSE UNDERGRADUATE · BUET</text>
+<text x="80" y="306" font-family="Arial,sans-serif" font-size="17" fill="#805C55">Building thoughtfully. Learning continuously.</text>
+<text x="1060" y="190" font-family="Georgia,serif" font-size="76" fill="#FFF9F3" opacity=".85">✿</text>
+</svg>
