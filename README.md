@@ -96,16 +96,9 @@ I enjoy exploring how things work, turning ideas into practical projects, and le
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MoumitaTalukderMou&show_icons=true&hide_border=true&bg_color=0B1020&title_color=C4B5FD&icon_color=F472B6&text_color=E2E8F0&ring_color=F472B6" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoumitaTalukderMou&layout=compact&hide_border=true&bg_color=0B1020&title_color=C4B5FD&text_color=E2E8F0" alt="Most used languages" />
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=MoumitaTalukderMou&hide_border=true&background=0B1020&ring=F472B6&fire=F59E0B&currStreakLabel=C4B5FD&sideLabels=C4B5FD&currStreakNum=FFFFFF&sideNums=E2E8F0&dates=94A3B8" alt="GitHub contribution streak" />
-
-<br/><br/>
-
-<a href="https://github.com/MoumitaTalukderMou">View my contribution calendar on GitHub ↗</a>
+<a href="https://github.com/MoumitaTalukderMou?tab=repositories">Explore my repositories ↗</a>
+&nbsp; · &nbsp;
+<a href="https://github.com/MoumitaTalukderMou?tab=overview">View my GitHub contributions ↗</a>
 
 </div>
 
