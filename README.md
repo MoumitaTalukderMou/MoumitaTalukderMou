@@ -55,7 +55,6 @@ I enjoy exploring how things work, turning ideas into practical projects, and le
 |:--|:--|
 | [**Boitoi — Online Book Shop**](https://github.com/MoumitaTalukderMou/Boitoi-OnlineBookShop) | An online bookstore project with authentication, catalog, cart, orders, and reviews |
 | [**AlgoAnimate**](https://github.com/MoumitaTalukderMou/AlgoAnimate) | An algorithm-visualization project built with JavaFX |
-| [**GridWise / SUST Hackathon**](https://github.com/MoumitaTalukderMou/sust_hackathon) | A hackathon project exploring campus energy scheduling |
 | [**Bubble Shooter**](https://github.com/MoumitaTalukderMou/bubble-shooter-term-project) | A game project developed as part of coursework |
 
 ## GitHub at a glance
