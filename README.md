@@ -67,17 +67,24 @@ I enjoy exploring how things work, turning ideas into practical projects, and le
 
 ## ✦ Featured projects
 
-<div align="center">
-
-<a href="https://github.com/MoumitaTalukderMou/Boitoi-OnlineBookShop"><img src="assets/projects/boitoi-card.svg" width="48%" alt="Boitoi — Online Book Shop project card" /></a>
-<a href="https://github.com/MoumitaTalukderMou/AlgoAnimate"><img src="assets/projects/algoanimate-card.svg" width="48%" alt="AlgoAnimate — Algorithm Visualizer project card" /></a>
-
-<br/>
-
-<a href="https://github.com/MoumitaTalukderMou/bubble-shooter-term-project"><img src="assets/projects/bubble-shooter-card.svg" width="48%" alt="Bubble Shooter project card" /></a>
-<a href="https://github.com/MoumitaTalukderMou/frog-alarm"><img src="assets/projects/froggy-alarm-card.svg" width="48%" alt="Froggy Alarm project card" /></a>
-
-</div>
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/MoumitaTalukderMou/Boitoi-OnlineBookShop"><img src="https://raw.githubusercontent.com/MoumitaTalukderMou/MoumitaTalukderMou/main/assets/projects/boitoi-card.svg" width="100%" alt="Boitoi — Online Book Shop" /></a>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/MoumitaTalukderMou/AlgoAnimate"><img src="https://raw.githubusercontent.com/MoumitaTalukderMou/MoumitaTalukderMou/main/assets/projects/algoanimate-card.svg" width="100%" alt="AlgoAnimate — Algorithm Visualizer" /></a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/MoumitaTalukderMou/bubble-shooter-term-project"><img src="https://raw.githubusercontent.com/MoumitaTalukderMou/MoumitaTalukderMou/main/assets/projects/bubble-shooter-card.svg" width="100%" alt="Bubble Shooter" /></a>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/MoumitaTalukderMou/frog-alarm"><img src="https://raw.githubusercontent.com/MoumitaTalukderMou/MoumitaTalukderMou/main/assets/projects/froggy-alarm-card.svg" width="100%" alt="Froggy Alarm" /></a>
+</td>
+</tr>
+</table>
 
 ---
 
