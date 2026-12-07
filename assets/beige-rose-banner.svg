@@ -1,14 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F0E8"/><stop offset=".55" stop-color="#E8D4CC"/><stop offset="1" stop-color="#C58F91"/></linearGradient>
- <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#A87878" opacity=".23"/></pattern>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#090D1F"/><stop offset=".52" stop-color="#24134A"/><stop offset="1" stop-color="#641B67"/></linearGradient>
+ <radialGradient id="glow"><stop offset="0" stop-color="#F044A2" stop-opacity=".65"/><stop offset="1" stop-color="#F044A2" stop-opacity="0"/></radialGradient>
+ <pattern id="stars" width="46" height="46" patternUnits="userSpaceOnUse"><circle cx="4" cy="5" r="1.3" fill="#C4B5FD" opacity=".42"/><circle cx="28" cy="25" r=".8" fill="#F9A8D4" opacity=".38"/></pattern>
 </defs>
-<rect width="1200" height="360" rx="28" fill="url(#bg)"/><rect width="1200" height="360" rx="28" fill="url(#dots)"/>
-<circle cx="1030" cy="70" r="170" fill="#FFF9F3" opacity=".28"/><circle cx="1090" cy="320" r="210" fill="#9D686C" opacity=".12"/>
-<path d="M0 290 C220 230 320 370 560 285 S930 220 1200 290" fill="none" stroke="#FFF9F3" stroke-width="2" opacity=".7"/>
-<text x="78" y="118" font-family="Georgia,serif" font-size="25" letter-spacing="5" fill="#805C55">HELLO, I'M</text>
-<text x="72" y="205" font-family="Georgia,serif" font-size="76" font-weight="bold" fill="#553F3A">Moumita.</text>
-<text x="80" y="258" font-family="Arial,sans-serif" font-size="23" letter-spacing="2" fill="#76564F">CSE UNDERGRADUATE · BUET</text>
-<text x="80" y="306" font-family="Arial,sans-serif" font-size="17" fill="#805C55">Building thoughtfully. Learning continuously.</text>
-<text x="1060" y="190" font-family="Georgia,serif" font-size="76" fill="#FFF9F3" opacity=".85">✿</text>
+<rect width="1200" height="360" rx="28" fill="url(#bg)"/><rect width="1200" height="360" rx="28" fill="url(#stars)"/>
+<circle cx="1000" cy="95" r="270" fill="url(#glow)"/><circle cx="1100" cy="340" r="220" fill="#7C3AED" opacity=".18"/>
+<path d="M0 290 C220 230 350 365 590 280 S950 220 1200 285" fill="none" stroke="#C4B5FD" stroke-width="2" opacity=".35"/>
+<path d="M810 0 L1200 0 L1200 360" fill="none" stroke="#F9A8D4" stroke-width="1" opacity=".18"/>
+<text x="78" y="112" font-family="Arial,sans-serif" font-size="22" letter-spacing="7" fill="#C4B5FD">HELLO, I'M</text>
+<text x="72" y="205" font-family="Georgia,serif" font-size="82" font-weight="bold" fill="#FFFFFF">Moumita.</text>
+<text x="80" y="258" font-family="Arial,sans-serif" font-size="23" letter-spacing="2" fill="#F9A8D4">CSE UNDERGRADUATE · BUET</text>
+<text x="80" y="306" font-family="Arial,sans-serif" font-size="17" fill="#DDD6FE">Building ideas into reality, one commit at a time.</text>
+<text x="1060" y="190" font-family="Georgia,serif" font-size="100" fill="#F9A8D4" opacity=".9">✦</text>
 </svg>
