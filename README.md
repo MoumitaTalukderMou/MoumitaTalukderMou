@@ -69,19 +69,59 @@ I enjoy exploring how things work, turning ideas into practical projects, and le
 
 <table>
 <tr>
-<td width="50%" align="center" valign="top">
-<a href="https://github.com/MoumitaTalukderMou/Boitoi-OnlineBookShop"><img src="https://raw.githubusercontent.com/MoumitaTalukderMou/MoumitaTalukderMou/main/assets/projects/boitoi-card.svg" width="100%" alt="Boitoi — Online Book Shop" /></a>
+<td width="50%" valign="top" align="center">
+
+![Boitoi accent](https://img.shields.io/badge/01-EC4899?style=for-the-badge&labelColor=831843)
+
+### 📚 Boitoi
+
+**ONLINE BOOK SHOP**
+
+An online bookstore with authentication, book catalog, cart, orders, and reviews.
+
+[![Open project](https://img.shields.io/badge/VIEW_PROJECT-EC4899?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoumitaTalukderMou/Boitoi-OnlineBookShop)
+
 </td>
-<td width="50%" align="center" valign="top">
-<a href="https://github.com/MoumitaTalukderMou/AlgoAnimate"><img src="https://raw.githubusercontent.com/MoumitaTalukderMou/MoumitaTalukderMou/main/assets/projects/algoanimate-card.svg" width="100%" alt="AlgoAnimate — Algorithm Visualizer" /></a>
+<td width="50%" valign="top" align="center">
+
+![AlgoAnimate accent](https://img.shields.io/badge/02-8B5CF6?style=for-the-badge&labelColor=4C1D95)
+
+### ⚙️ AlgoAnimate
+
+**ALGORITHM VISUALIZER**
+
+An interactive JavaFX application for visualizing algorithms.
+
+[![Open project](https://img.shields.io/badge/VIEW_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoumitaTalukderMou/AlgoAnimate)
+
 </td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="top">
-<a href="https://github.com/MoumitaTalukderMou/bubble-shooter-term-project"><img src="https://raw.githubusercontent.com/MoumitaTalukderMou/MoumitaTalukderMou/main/assets/projects/bubble-shooter-card.svg" width="100%" alt="Bubble Shooter" /></a>
+<td width="50%" valign="top" align="center">
+
+![Bubble Shooter accent](https://img.shields.io/badge/03-06B6D4?style=for-the-badge&labelColor=164E63)
+
+### 🎮 Bubble Shooter
+
+**GAME DEVELOPMENT**
+
+A game project developed as part of CSE coursework.
+
+[![Open project](https://img.shields.io/badge/VIEW_PROJECT-06B6D4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoumitaTalukderMou/bubble-shooter-term-project)
+
 </td>
-<td width="50%" align="center" valign="top">
-<a href="https://github.com/MoumitaTalukderMou/frog-alarm"><img src="https://raw.githubusercontent.com/MoumitaTalukderMou/MoumitaTalukderMou/main/assets/projects/froggy-alarm-card.svg" width="100%" alt="Froggy Alarm" /></a>
+<td width="50%" valign="top" align="center">
+
+![Froggy Alarm accent](https://img.shields.io/badge/04-22C55E?style=for-the-badge&labelColor=14532D)
+
+### 🐸 Froggy Alarm
+
+**INTERACTIVE ALARM GAME**
+
+A playful frog-themed alarm with pump and freeze controls, a spinning volume wheel, swipe-to-lock, and a wake-up challenge.
+
+[![Open project](https://img.shields.io/badge/VIEW_PROJECT-22C55E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoumitaTalukderMou/frog-alarm)
+
 </td>
 </tr>
 </table>
