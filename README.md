@@ -71,7 +71,7 @@ I enjoy exploring how things work, turning ideas into practical projects, and le
 
 <table>
 <tr>
-<td width="50%" valign="top" align="center">
+<td width="33%" valign="top" align="center">
 
 <img src="https://img.shields.io/badge/01-EC4899?style=for-the-badge&labelColor=831843" alt="Project 1" />
 
@@ -81,12 +81,12 @@ I enjoy exploring how things work, turning ideas into practical projects, and le
 
 An online bookstore with authentication, book catalog, cart, orders, and reviews.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=13&pause=900&color=F472B6&center=true&vCenter=true&width=250&lines=Browse+%E2%80%A2+Cart+%E2%80%A2+Order;A+complete+bookstore+experience" alt="Boitoi animated tagline" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=12&pause=900&color=F472B6&center=true&vCenter=true&width=220&lines=Browse+%E2%80%A2+Cart+%E2%80%A2+Order;A+complete+bookstore+experience" alt="Boitoi animated tagline" />
 
-[![OPEN REPOSITORY](https://img.shields.io/badge/OPEN_REPOSITORY-EC4899?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoumitaTalukderMou/Boitoi-OnlineBookShop)
+[![OPEN PROJECT](https://img.shields.io/badge/OPEN_PROJECT-EC4899?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoumitaTalukderMou/Boitoi-OnlineBookShop)
 
 </td>
-<td width="50%" valign="top" align="center">
+<td width="33%" valign="top" align="center">
 
 <img src="https://img.shields.io/badge/02-8B5CF6?style=for-the-badge&labelColor=4C1D95" alt="Project 2" />
 
@@ -96,14 +96,12 @@ An online bookstore with authentication, book catalog, cart, orders, and reviews
 
 A JavaFX project for visualizing algorithms through an interactive interface.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=13&pause=900&color=A78BFA&center=true&vCenter=true&width=250&lines=Visualize+the+logic;Algorithms+in+motion" alt="AlgoAnimate animated tagline" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=12&pause=900&color=A78BFA&center=true&vCenter=true&width=220&lines=Visualize+the+logic;Algorithms+in+motion" alt="AlgoAnimate animated tagline" />
 
-[![OPEN REPOSITORY](https://img.shields.io/badge/OPEN_REPOSITORY-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoumitaTalukderMou/AlgoAnimate)
+[![OPEN PROJECT](https://img.shields.io/badge/OPEN_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoumitaTalukderMou/AlgoAnimate)
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center">
+<td width="33%" valign="top" align="center">
 
 <img src="https://img.shields.io/badge/03-06B6D4?style=for-the-badge&labelColor=164E63" alt="Project 3" />
 
@@ -113,12 +111,15 @@ A JavaFX project for visualizing algorithms through an interactive interface.
 
 A game project developed as part of CSE coursework.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=13&pause=900&color=22D3EE&center=true&vCenter=true&width=250&lines=Aim+%E2%80%A2+Shoot+%E2%80%A2+Play;A+coursework+game+project" alt="Bubble Shooter animated tagline" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=12&pause=900&color=22D3EE&center=true&vCenter=true&width=220&lines=Aim+%E2%80%A2+Shoot+%E2%80%A2+Play;A+coursework+game+project" alt="Bubble Shooter animated tagline" />
 
-[![OPEN REPOSITORY](https://img.shields.io/badge/OPEN_REPOSITORY-06B6D4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoumitaTalukderMou/bubble-shooter-term-project)
+[![OPEN PROJECT](https://img.shields.io/badge/OPEN_PROJECT-06B6D4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoumitaTalukderMou/bubble-shooter-term-project)
 
 </td>
-<td width="50%" valign="top" align="center">
+</tr>
+<tr>
+<td></td>
+<td width="33%" valign="top" align="center">
 
 <img src="https://img.shields.io/badge/04-22C55E?style=for-the-badge&labelColor=14532D" alt="Project 4" />
 
@@ -126,13 +127,14 @@ A game project developed as part of CSE coursework.
 
 **INTERACTIVE ALARM GAME**
 
-A playful alarm experience with a frog-themed clock, pump and freeze controls, a spinning volume wheel, swipe-to-lock, and a wake-up challenge.
+A playful frog-themed alarm with pump and freeze controls, a spinning volume wheel, swipe-to-lock, and a wake-up challenge.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=13&pause=900&color=4ADE80&center=true&vCenter=true&width=250&lines=Pump+%E2%80%A2+Freeze+%E2%80%A2+Spin;Can+you+beat+the+alarm%3F" alt="Froggy Alarm animated tagline" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=12&pause=900&color=4ADE80&center=true&vCenter=true&width=220&lines=Pump+%E2%80%A2+Freeze+%E2%80%A2+Spin;Can+you+beat+the+alarm%3F" alt="Froggy Alarm animated tagline" />
 
-[![OPEN REPOSITORY](https://img.shields.io/badge/OPEN_REPOSITORY-22C55E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoumitaTalukderMou/frog-alarm)
+[![OPEN PROJECT](https://img.shields.io/badge/OPEN_PROJECT-22C55E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoumitaTalukderMou/frog-alarm)
 
 </td>
+<td></td>
 </tr>
 </table>
 
