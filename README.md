@@ -81,8 +81,6 @@ I enjoy exploring how things work, turning ideas into practical projects, and le
 
 An online bookstore with authentication, catalog, cart, orders, and reviews.
 
-<img src="https://img.shields.io/badge/FULL--STACK-EC4899?style=flat-square" alt="Full stack" />
-
 [![VIEW PROJECT](https://img.shields.io/badge/VIEW_PROJECT-EC4899?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoumitaTalukderMou/Boitoi-OnlineBookShop)
 
 </td>
@@ -95,8 +93,6 @@ An online bookstore with authentication, catalog, cart, orders, and reviews.
 <sub><b>ALGORITHM VISUALIZER</b></sub>
 
 A JavaFX application that brings algorithm concepts to life through visualization.
-
-<img src="https://img.shields.io/badge/JAVA%20%7C%20JAVAFX-8B5CF6?style=flat-square" alt="Java and JavaFX" />
 
 [![VIEW PROJECT](https://img.shields.io/badge/VIEW_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoumitaTalukderMou/AlgoAnimate)
 
@@ -113,8 +109,6 @@ A JavaFX application that brings algorithm concepts to life through visualizatio
 
 A fun game project developed as part of CSE coursework.
 
-<img src="https://img.shields.io/badge/GAME%20%7C%20COURSEWORK-06B6D4?style=flat-square" alt="Game and coursework" />
-
 [![VIEW PROJECT](https://img.shields.io/badge/VIEW_PROJECT-06B6D4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoumitaTalukderMou/bubble-shooter-term-project)
 
 </td>
@@ -127,8 +121,6 @@ A fun game project developed as part of CSE coursework.
 <sub><b>INTERACTIVE ALARM GAME</b></sub>
 
 A frog-themed alarm with pump and freeze controls, a spinning volume wheel, and a wake-up challenge.
-
-<img src="https://img.shields.io/badge/INTERACTIVE%20%7C%20GAME-22C55E?style=flat-square" alt="Interactive game" />
 
 [![VIEW PROJECT](https://img.shields.io/badge/VIEW_PROJECT-22C55E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoumitaTalukderMou/frog-alarm)
 
