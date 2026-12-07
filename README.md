@@ -69,64 +69,13 @@ I enjoy exploring how things work, turning ideas into practical projects, and le
 
 <div align="center">
 
-<table>
-<tr>
-<td width="50%" valign="top" align="center" bgcolor="#17132B">
+<a href="https://github.com/MoumitaTalukderMou/Boitoi-OnlineBookShop"><img src="assets/projects/boitoi-card.svg" width="48%" alt="Boitoi — Online Book Shop project card" /></a>
+<a href="https://github.com/MoumitaTalukderMou/AlgoAnimate"><img src="assets/projects/algoanimate-card.svg" width="48%" alt="AlgoAnimate — Algorithm Visualizer project card" /></a>
 
-<img src="https://img.shields.io/badge/01-EC4899?style=for-the-badge&labelColor=831843" alt="01" />
+<br/>
 
-### 📚 Boitoi
-
-<sub><b>ONLINE BOOK SHOP</b></sub>
-
-An online bookstore with authentication, catalog, cart, orders, and reviews.
-
-[![VIEW PROJECT](https://img.shields.io/badge/VIEW_PROJECT-EC4899?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoumitaTalukderMou/Boitoi-OnlineBookShop)
-
-</td>
-<td width="50%" valign="top" align="center" bgcolor="#20163B">
-
-<img src="https://img.shields.io/badge/02-8B5CF6?style=for-the-badge&labelColor=4C1D95" alt="02" />
-
-### ⚙️ AlgoAnimate
-
-<sub><b>ALGORITHM VISUALIZER</b></sub>
-
-A JavaFX application that brings algorithm concepts to life through visualization.
-
-[![VIEW PROJECT](https://img.shields.io/badge/VIEW_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoumitaTalukderMou/AlgoAnimate)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center" bgcolor="#102B3A">
-
-<img src="https://img.shields.io/badge/03-06B6D4?style=for-the-badge&labelColor=164E63" alt="03" />
-
-### 🎮 Bubble Shooter
-
-<sub><b>GAME DEVELOPMENT</b></sub>
-
-A fun game project developed as part of CSE coursework.
-
-[![VIEW PROJECT](https://img.shields.io/badge/VIEW_PROJECT-06B6D4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoumitaTalukderMou/bubble-shooter-term-project)
-
-</td>
-<td width="50%" valign="top" align="center" bgcolor="#123226">
-
-<img src="https://img.shields.io/badge/04-22C55E?style=for-the-badge&labelColor=14532D" alt="04" />
-
-### 🐸 Froggy Alarm
-
-<sub><b>INTERACTIVE ALARM GAME</b></sub>
-
-A frog-themed alarm with pump and freeze controls, a spinning volume wheel, and a wake-up challenge.
-
-[![VIEW PROJECT](https://img.shields.io/badge/VIEW_PROJECT-22C55E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoumitaTalukderMou/frog-alarm)
-
-</td>
-</tr>
-</table>
+<a href="https://github.com/MoumitaTalukderMou/bubble-shooter-term-project"><img src="assets/projects/bubble-shooter-card.svg" width="48%" alt="Bubble Shooter project card" /></a>
+<a href="https://github.com/MoumitaTalukderMou/frog-alarm"><img src="assets/projects/froggy-alarm-card.svg" width="48%" alt="Froggy Alarm project card" /></a>
 
 </div>
 
