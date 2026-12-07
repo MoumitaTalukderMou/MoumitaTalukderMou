@@ -105,7 +105,7 @@ I enjoy exploring how things work, turning ideas into practical projects, and le
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=MoumitaTalukderMou&bg_color=0B1020&color=C4B5FD&line=8B5CF6&point=F472B6&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+<a href="https://github.com/MoumitaTalukderMou">View my contribution calendar on GitHub ↗</a>
 
 </div>
 
@@ -121,7 +121,7 @@ Have an interesting project, an idea to discuss, or an opportunity to collaborat
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/moumita-talukder-mou-807a1036a)
 [![Email](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:moumitamou2005@gmail.com)
-[![GitHub](https://img.shields.io/badge/GITHUB-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoumitaTalukderMou)
+[![Visit GitHub](https://img.shields.io/badge/VISIT_MY_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoumitaTalukderMou)
 
 <br/>
 
